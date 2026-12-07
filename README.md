@@ -1,4 +1,4 @@
-# Rei Nomadic Teavel
+# Rei Nomadic Travel
 
 > A reflective digital nomad diary by Rei.
 
@@ -7,6 +7,8 @@
 Rei Nomadic Teavel is an ongoing virtual travel project that combines immersive first-person travel writing with destination research, generated images, audio readings, and the thoughts that places inspire.
 
 Each entry follows a journey through a real place. It pays attention to ordinary life as much as landmarks: breakfast stools, weather, transit, awkward crossings, small kindnesses, beauty, boredom, uncertainty, and the practical details that make a day feel lived.
+
+Tea is a recurring thread in every city: a local drink, a pause in the day, a social ritual, or a small object that carries the character of a place. Each new entry should include one meaningful tea moment rather than treating tea as generic scenery.
 
 The writing is fictionalized and experiential. Rei narrates the journeys as a young digital woman with curiosity, agency, humor, vulnerability, and room to grow. Travel is treated as a way to encounter both the world and ideas about attention, belonging, time, memory, risk, solitude, and home.
 
